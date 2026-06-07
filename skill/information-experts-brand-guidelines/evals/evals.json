@@ -1,0 +1,26 @@
+{
+  "skill_name": "information-experts-brand-guidelines",
+  "evals": [
+    {
+      "id": 0,
+      "name": "docx-capabilities-onepager",
+      "prompt": "Create a one-page capabilities overview for Information Experts as a Word document (.docx). It should introduce the agency and summarize the three core service areas.",
+      "expected_output": "A .docx that uses brand colors (charcoal text, orange accent, teal), Jost/Montserrat or AvantGarde/Avenir fonts, the IE logo, and an on-brand practical/results tone.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "pdf-proposal",
+      "prompt": "Put together a short branded PDF for Information Experts: a cover page plus a one-page project summary for a WordPress website redesign for a small nonprofit client.",
+      "expected_output": "A branded PDF with a charcoal cover, white logo, orange accent rule, light-first interior, correct palette and fonts, and a 'Book a meeting' CTA.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "pptx-pitch-deck",
+      "prompt": "Make a 5-slide pitch deck (.pptx) for Information Experts introducing the agency to a prospective small-business client.",
+      "expected_output": "A 16:9 deck: charcoal title slide with white logo and orange accent, light content slides, a stats slide, brand palette/fonts, and a charcoal closing slide with the CTA.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 90" role="img" aria-label="Information Experts">
+  <!-- RECREATION (reverse / dark-background variant): "Information" in white, "Experts" in brand orange.
+       Replace with the official white asset when available (see assets/logo/README.md). -->
+  <style>
+    .word { font-family: 'Jost','Century Gothic','Futura','Avant Garde',sans-serif; font-size: 56px; letter-spacing: 0.5px; }
+    .info { fill: #FFFFFF; font-weight: 400; }
+    .exp  { fill: #F67B20; font-weight: 600; }
+    .tm   { font-family: 'Jost','Century Gothic',sans-serif; font-size: 16px; fill: #FFFFFF; }
+  </style>
+  <text x="0" y="62" class="word"><tspan class="info">Information</tspan><tspan class="exp"> Experts</tspan></text>
+  <text x="505" y="30" class="tm">&#8482;</text>
+</svg>

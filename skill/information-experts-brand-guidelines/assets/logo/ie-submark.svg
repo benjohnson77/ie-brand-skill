@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 168" role="img" aria-label="Information Experts sub mark">
+  <!-- RECREATION of the Information Experts sub mark: a mosaic of brand-color squares.
+       Use in small/compact spaces (favicons, avatars, corner marks). Replace with the
+       official sub mark when available (see assets/logo/README.md). -->
+  <!-- row 1 -->
+  <rect x="0"   y="0"   width="52" height="52" fill="#F67B20"/>
+  <rect x="58"  y="0"   width="52" height="52" fill="#6A737C"/>
+  <rect x="116" y="0"   width="52" height="52" fill="#0092B7"/>
+  <!-- row 2 -->
+  <rect x="0"   y="58"  width="52" height="52" fill="#F67B20"/>
+  <rect x="58"  y="58"  width="52" height="52" fill="#6A737C"/>
+  <rect x="116" y="58"  width="52" height="52" fill="#0092B7"/>
+  <!-- row 3 (offset, two squares) -->
+  <rect x="58"  y="116" width="52" height="52" fill="#ABB8BF"/>
+  <rect x="116" y="116" width="52" height="52" fill="#1B5E72"/>
+</svg>

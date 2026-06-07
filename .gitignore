@@ -1,0 +1,11 @@
+# Python / build cruft
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local render/QA scratch
+_renders/
+_show*/
+_prem*/
+_gallery*/
+*.tmp

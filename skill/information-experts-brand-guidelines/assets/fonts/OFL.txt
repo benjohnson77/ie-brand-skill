@@ -1,0 +1,9 @@
+Jost and Montserrat are licensed under the SIL Open Font License, Version 1.1.
+
+This license permits the fonts to be used, studied, modified, and redistributed
+freely (including bundled with this skill) as long as they are not sold by
+themselves. The full license text is available at:
+https://openfontlicense.org  (SIL OFL 1.1)
+
+Jost © 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
+Montserrat © 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)

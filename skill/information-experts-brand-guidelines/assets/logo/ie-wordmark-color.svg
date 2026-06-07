@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 90" role="img" aria-label="Information Experts">
+  <!-- RECREATION of the Information Experts wordmark for placeholder use.
+       Replace with the official asset when available (see assets/logo/README.md). -->
+  <style>
+    .word { font-family: 'Jost','Century Gothic','Futura','Avant Garde',sans-serif; font-size: 56px; letter-spacing: 0.5px; }
+    .info { fill: #282828; font-weight: 400; }
+    .exp  { fill: #F67B20; font-weight: 600; }
+    .tm   { font-family: 'Jost','Century Gothic',sans-serif; font-size: 16px; fill: #282828; }
+  </style>
+  <text x="0" y="62" class="word"><tspan class="info">Information</tspan><tspan class="exp"> Experts</tspan></text>
+  <text x="505" y="30" class="tm">&#8482;</text>
+</svg>
