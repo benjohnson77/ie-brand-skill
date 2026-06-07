@@ -24,18 +24,27 @@ The live site only serves the `site/` folder. Everything else is source/referenc
 
 This is the no-secrets, point-and-click route. ~5 minutes.
 
-### 1. Put this folder on GitHub
+### 1. Put this on GitHub
 
-From inside `IE-Brand-Project/` (git is already initialized with a first commit):
+The project ships as a **git bundle** (`IE-Brand-Project.bundle`, sitting next to this folder) —
+a single file containing the repo with its first commit already made. Clone it on your Mac to get
+a clean repository, then push:
 
 ```bash
-# create the repo on github.com first (empty, no README), then:
+# 1. clone the bundle into a fresh repo (full history, branch: main)
+git clone IE-Brand-Project.bundle ie-brand-skill
+cd ie-brand-skill
+
+# 2. create an empty repo on github.com (no README), then point at it and push
 git remote add origin https://github.com/<your-username>/ie-brand-skill.git
-git branch -M main
 git push -u origin main
 ```
 
-(If you use the GitHub CLI: `gh repo create ie-brand-skill --public --source=. --push`.)
+(With the GitHub CLI it's one line: `gh repo create ie-brand-skill --public --source=. --push`.)
+
+> The `IE-Brand-Project/` folder also contains the same files if you'd rather work in it directly.
+> It has a partial `.git` from the build sandbox — if you go that route, run `rm -rf .git` inside
+> the folder first, then `git init`. Using the bundle above avoids that entirely.
 
 ### 2. Connect it to Cloudflare Pages
 
